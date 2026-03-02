@@ -1,0 +1,137 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".MainActivity"
+    android:background="@color/white">
+
+    <TextView
+        android:id="@+id/t1"
+        android:layout_width="330dp"
+        android:layout_height="75dp"
+        android:layout_alignParentTop="true"
+        android:layout_alignParentEnd="true"
+        android:layout_marginTop="1dp"
+        android:layout_marginEnd="19dp"
+        android:text="KIDS LEARNING"
+        android:textAlignment="center"
+        android:textColor="#FD0404"
+        android:textSize="37dp"
+        android:textStyle="bold" />
+
+    <ImageView
+        android:id="@+id/i1"
+        android:layout_width="121dp"
+        android:layout_height="140dp"
+        android:layout_below="@+id/t1"
+        android:layout_alignParentEnd="true"
+        android:layout_marginTop="-19dp"
+        android:layout_marginEnd="292dp"
+        android:src="@drawable/ah" />
+
+    <ImageView
+        android:id="@+id/i2"
+        android:layout_width="120dp"
+        android:layout_height="120dp"
+        android:layout_below="@+id/t1"
+        android:layout_alignParentEnd="true"
+        android:layout_marginTop="55dp"
+        android:layout_marginEnd="138dp"
+        android:src="@drawable/oo" />
+
+    <ImageView
+        android:id="@+id/i3"
+        android:layout_width="107dp"
+        android:layout_height="116dp"
+        android:layout_below="@+id/t1"
+        android:layout_alignParentTop="true"
+        android:layout_alignParentEnd="true"
+        android:layout_marginTop="231dp"
+        android:layout_marginEnd="296dp"
+        android:src="@drawable/ee" />
+
+    <ImageView
+        android:id="@+id/i4"
+        android:layout_width="121dp"
+        android:layout_height="107dp"
+        android:layout_below="@+id/t1"
+        android:layout_alignParentEnd="true"
+        android:layout_marginTop="1dp"
+        android:layout_marginEnd="5dp"
+        android:src="@drawable/aa" />
+
+    <ImageView
+        android:id="@+id/i5"
+        android:layout_width="110dp"
+        android:layout_height="124dp"
+        android:layout_below="@+id/t1"
+        android:layout_alignParentEnd="true"
+        android:layout_marginTop="156dp"
+        android:layout_marginEnd="0dp"
+        android:src="@drawable/bb1" />
+
+    <ImageView
+        android:id="@+id/i6"
+        android:layout_width="119dp"
+        android:layout_height="127dp"
+        android:layout_below="@+id/t1"
+        android:layout_alignParentEnd="true"
+        android:layout_marginTop="283dp"
+        android:layout_marginEnd="96dp"
+        android:src="@drawable/aa2" />
+
+    <ImageView
+        android:id="@+id/i7"
+        android:layout_width="112dp"
+        android:layout_height="130dp"
+        android:layout_below="@+id/t1"
+        android:layout_alignParentEnd="true"
+        android:layout_marginTop="276dp"
+        android:layout_marginEnd="216dp"
+        android:src="@drawable/aa1" />
+
+    <Button
+        android:id="@+id/b1"
+        android:layout_width="206dp"
+        android:layout_height="wrap_content"
+        android:layout_below="@+id/i7"
+        android:layout_alignParentEnd="true"
+        android:layout_marginTop="20dp"
+        android:layout_marginEnd="204dp"
+        android:backgroundTint="#E91E63"
+        android:text="Hindi"
+        android:textAlignment="center"
+        android:textSize="40dp"
+        android:textStyle="bold" />
+
+    <Button
+        android:id="@+id/b2"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_below="@+id/i7"
+        android:layout_alignParentEnd="true"
+        android:layout_marginTop="19dp"
+        android:layout_marginEnd="10dp"
+        android:backgroundTint="#E91E63"
+        android:text="English"
+        android:textAlignment="center"
+        android:textSize="40dp"
+        android:textStyle="bold" />
+
+    <Button
+        android:id="@+id/b3"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_alignParentTop="true"
+        android:layout_alignParentEnd="true"
+        android:layout_marginTop="604dp"
+        android:layout_marginEnd="99dp"
+        android:backgroundTint="#E91E63"
+        android:text="Maths"
+        android:textAlignment="center"
+        android:textSize="40dp"
+        android:textStyle="bold" />
+
+</RelativeLayout>

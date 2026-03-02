@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".MainActivity25">
+    <TextView
+        android:id="@+id/tv"
+        android:layout_width="225dp"
+        android:layout_height="263dp"
+        android:layout_alignParentEnd="true"
+        android:layout_alignParentBottom="true"
+        android:layout_marginEnd="92dp"
+        android:layout_marginBottom="459dp"
+        android:text="A"
+        android:textAlignment="center"
+        android:textColor="#F44336"
+        android:textSize="150dp"
+        android:textStyle="italic"
+        tools:layout_editor_absoluteX="87dp"
+        tools:layout_editor_absoluteY="100dp" />
+    <ImageView
+        android:id="@+id/im"
+        android:layout_width="412dp"
+        android:layout_height="290dp"
+        android:layout_alignParentEnd="true"
+        android:layout_alignParentBottom="true"
+        android:layout_marginEnd="-1dp"
+        android:layout_marginBottom="159dp" />
+
+    <ImageView
+        android:id="@+id/im1"
+        android:layout_width="110dp"
+        android:layout_height="86dp"
+        android:layout_alignParentEnd="true"
+        android:layout_alignParentBottom="true"
+        android:layout_marginEnd="7dp"
+        android:layout_marginBottom="2dp" />
+
+    <ImageView
+        android:id="@+id/im2"
+        android:layout_width="135dp"
+        android:layout_height="88dp"
+        android:layout_alignParentBottom="true"
+        android:layout_marginBottom="0dp" />
+
+    <ImageView
+        android:id="@+id/im3"
+        android:layout_width="139dp"
+        android:layout_height="wrap_content"
+        android:layout_alignParentTop="true"
+        android:layout_alignParentEnd="true"
+        android:layout_alignParentBottom="true"
+        android:layout_marginTop="643dp"
+        android:layout_marginEnd="128dp"
+        android:layout_marginBottom="2dp" />
+</RelativeLayout>
